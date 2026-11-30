@@ -1,0 +1,23 @@
+=== Sistema ===
+Linux mamitomoe-AO725 6.14.0-37-generic #37~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 10:25:38 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Linux Mint"
+VERSION="22.3 (Zena)"
+ID=linuxmint
+ID_LIKE="ubuntu debian"
+PRETTY_NAME="Linux Mint 22.3"
+up 21 minutes
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:           1,6Gi       1,2Gi       153Mi        19Mi       414Mi       404Mi
+=== Usuario ===
+mamitomoe
+uid=1000(mamitomoe) gid=1000(mamitomoe) grupos=1000(mamitomoe),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),105(lpadmin),125(sambashare)
+mamitomoe adm cdrom sudo dip plugdev users lpadmin sambashare
+=== Disco ===
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+tmpfs            167M   1,6M  166M   1% /run
+/dev/sda3        219G    44G  164G  21% /
+tmpfs            834M      0  834M   0% /dev/shm
+tmpfs            5,0M    12K  5,0M   1% /run/lock
+/dev/sda2        512M   6,2M  506M   2% /boot/efi
+tmpfs            167M   144K  167M   1% /run/user/1000
+12K	.
